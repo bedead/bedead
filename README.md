@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-05*
+##### 🌟 *2026-12-06*
 
-###### "Junior engineers ask if it can be built; senior engineers ask if it should be deleted."
+###### Anyone can write code that a computer understands. Real engineering is writing code that humans can forgive you for later.
 <!-- QUOTE:END -->
