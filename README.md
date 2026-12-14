@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-13*
+##### 🌟 *2026-12-14*
 
-###### Success is not forged in the lightning strike of talent, but in the stubborn, daily friction of refusing to quit.
+###### Success is the quiet echo of every time you stood back up when the floor was the only thing holding you.
 <!-- QUOTE:END -->
