@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-14*
+##### 🌟 *2026-12-15*
 
-###### Success is the quiet echo of every time you stood back up when the floor was the only thing holding you.
+###### Success isn't found at the finish line; it is forged in the quiet resilience of every time you refuse to stay down.
 <!-- QUOTE:END -->
