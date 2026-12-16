@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-15*
+##### 🌟 *2026-12-16*
 
-###### Success isn't found at the finish line; it is forged in the quiet resilience of every time you refuse to stay down.
+###### The hardest part of software engineering isn't writing clever code; it’s having the discipline to write boring code that others can debug tomorrow.
 <!-- QUOTE:END -->
