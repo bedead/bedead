@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-21*
+##### 🌟 *2026-12-22*
 
-###### Success is not a sudden summit, but the quiet art of climbing one more bruised, relentless inch when the mountain begs you to quit.
+###### Anyone can write code that a computer understands. Real engineering is writing code that the next human won't curse you for.
 <!-- QUOTE:END -->
