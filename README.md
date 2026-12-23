@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-22*
+##### 🌟 *2026-12-23*
 
-###### Anyone can write code that a computer understands. Real engineering is writing code that the next human won't curse you for.
+###### There are two hard things in computer science: cache invalidation, naming things, and off-by-one errors.
 <!-- QUOTE:END -->
