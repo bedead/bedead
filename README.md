@@ -6,7 +6,7 @@
 ## Cool Quote
 
 <!-- QUOTE:START -->
-##### 🌟 *2026-12-23*
+##### 🌟 *2026-12-24*
 
-###### There are two hard things in computer science: cache invalidation, naming things, and off-by-one errors.
+###### Junior engineers build what works today; senior engineers build what can survive tomorrow's inevitable rewrites.
 <!-- QUOTE:END -->
