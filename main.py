@@ -3,8 +3,10 @@ import re
 import random
 import os
 import argparse
+import sys
 from dotenv import load_dotenv
 
+from check_readme_markers import validate_markers
 from multi_generator import MultiModelGenerator
 
 load_dotenv()
@@ -56,11 +58,20 @@ def generate_quote(length: str = "medium") -> str:
 
 if __name__ == "__main__":
     today = datetime.date.today().strftime("%Y-%m-%d")
-    quote = generate_quote(QUOTE_LENGTH)
 
     # Read current README.md
     with open("README.md", "r", encoding="utf-8") as f:
         content = f.read()
+
+    # Abort before calling the LLM if the README markers were removed or broken
+    marker_errors = validate_markers(content)
+    if marker_errors:
+        for error in marker_errors:
+            print(f"[ERROR] {error}", file=sys.stderr)
+        print("[ERROR] README.md has invalid quote markers; aborting without updating.", file=sys.stderr)
+        sys.exit(1)
+
+    quote = generate_quote(QUOTE_LENGTH)
 
     # Replace between markers
     new_section = f"##### 🌟 *{today}*\n\n###### {quote}"
